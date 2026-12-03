@@ -367,4 +367,5 @@ per-item tweaks.
 - [io_scene_psk_psa](https://github.com/DarklightGames/io_scene_psk_psa) by DarklightGames imports the
   meshes.
 - The Rigging tab is based on **zebby**'s `finals_rig_tools.py`.
+- **[AntiParty](https://github.com/AntiParty)** added the Posing tab's First Person mode and the forearm twist bones.
 - The compiled-shader approach follows the method of **ChronoHax** (author of finals_materials).
